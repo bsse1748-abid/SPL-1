@@ -3,13 +3,7 @@
 
 #include "graph.h"
 
-/*
- * Run Dijkstra's algorithm from router src.
- *   dist[v] = cheapest cost from src to v   (INF if unreachable)
- *   prev[v] = router before v on that path  (-1 if none)
- * Both arrays must have at least MAX_ROUTERS elements.
- * Failed links and DOWN routers are skipped (see edge_usable in graph.c).
- */
+
 void dijkstra(const Network *net, int src, int dist[], int prev[]);
 
 /* First router after src on the best path to dest, or -1 if none. */
